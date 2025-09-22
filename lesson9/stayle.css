@@ -1,0 +1,86 @@
+
+
+body{
+    background: #0040FF;
+background: linear-gradient(58deg, rgba(0, 64, 255, 1) 0%, rgba(204, 0, 0, 1) 80%);
+height: 100vh;
+}
+
+.login_container{
+    width: 350px;
+border-radius: 20px;
+    height: 500px;
+    background-color: rgba(0, 0, 0, 0.79);
+    margin: 100px auto;
+    padding: 50PX O ;
+}
+
+
+
+.Username{
+    width: 40%;
+    height: 50%;
+    background-color: transparent;
+    border: 2px solid rgb(0, 191, 255);
+    border-radius: 20px;
+    outline: none;
+    color: rgb(0, 191, 255);
+    padding: 0 20px;
+
+}
+
+
+
+
+.Username::placeholder{
+    color: rgb(0, 191, 255);
+
+}
+
+.login{
+    color: white;
+    text-align: center;
+}
+.lorem{
+    color: white;
+    text-align: center;
+}
+
+
+.pasword{
+    width: 40%;
+    height: 50%;
+    background-color: transparent;
+    border: 2px  rgb(17, 255, 0);
+    border-radius: 20px;
+    outline: none;
+    color: rgb(0, 191, 255);
+    padding: 0 20px;
+}
+
+
+
+
+
+
+.pasword ::placeholder{
+    color:rgb(0, 191, 255) ;
+}
+
+
+.lorem{
+    color: white;
+}
+
+.Username2{
+    width: 20%;
+    height: 10%;
+    background-color: transparent;
+    border: 2px  rgb(17, 255, 0);
+    border-radius: 20px;
+    outline: none;
+    color: rgb(17, 255, 0);
+    padding: 0 20px;
+}
+    
+    
